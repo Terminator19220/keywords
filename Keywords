@@ -1,0 +1,11 @@
+"""import keyword
+
+# Get all Python keywords
+keywords = keyword.kwlist
+
+# Print the keywords
+print("Python Keywords:")
+for kw in keywords:
+    print(kw)"""
+
+
